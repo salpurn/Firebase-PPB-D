@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549110864891",
+    "project_id": "flutter-notes-sal",
+    "storage_bucket": "flutter-notes-sal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549110864891:android:4f52595718ea3ecde9495e",
+        "android_client_info": {
+          "package_name": "com.example.crud_coba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA48HVjnhM8ZO9gGN6cAFfRvxwRYOMPTyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
